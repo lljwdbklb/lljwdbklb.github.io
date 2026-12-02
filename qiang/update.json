@@ -1,21 +1,21 @@
 {
-  "version": "1.0.4",
-  "build": "3",
-  "url": "https://github.com/lljwdbklb/lljwdbklb.github.io/releases/download/v1.0.4/qiang_release_104_3_chang.apk",
-  "content": "1) 两个包桌面名称分开：抢场① / 抢场②，分屏抢两个号不会认错窗口；2) 版本 1.0.4 / build 3，便于确认装的是哪一版；3) 功能同 1.0.3：选块页内自旋、14:00 一帧落位、接受须知轮询、双包 OTA、grab.js 热更新。",
+  "version": "1.0.7",
+  "build": "6",
+  "url": "https://lljwdbklb.github.io/qiang/apk/qiang_release_107_6_chang.apk",
+  "content": "1) 修复订场须知弹窗：条款强制滚到底，按标题倒计时等接受按钮解锁后再点接受，不再误关弹窗误报完成；2) 修复新版 canvas 绘制场地格子（带 rowspan/空行）的选中定位，按列几何排序取格；3) 免费场不再按 0 元判断，下一步高亮即可点。",
   "channel": "release",
   "packages": {
     "com.example.flutter_qiangchang": {
-      "version": "1.0.4",
-      "build": "3",
-      "url": "https://github.com/lljwdbklb/lljwdbklb.github.io/releases/download/v1.0.4/qiang_release_104_3_chang.apk",
-      "content": "1) 两个包桌面名称分开：抢场① / 抢场②，分屏抢两个号不会认错窗口；2) 版本 1.0.4 / build 3，便于确认装的是哪一版；3) 功能同 1.0.3：选块页内自旋、14:00 一帧落位、接受须知轮询、双包 OTA、grab.js 热更新。"
+      "version": "1.0.7",
+      "build": "6",
+      "url": "https://lljwdbklb.github.io/qiang/apk/qiang_release_107_6_chang.apk",
+      "content": "1) 修复订场须知弹窗：条款强制滚到底，按标题倒计时等接受按钮解锁后再点接受，不再误关弹窗误报完成；2) 修复新版 canvas 绘制场地格子（带 rowspan/空行）的选中定位，按列几何排序取格；3) 免费场不再按 0 元判断，下一步高亮即可点。"
     },
     "com.example.flutter_qiangchang2": {
-      "version": "1.0.4",
-      "build": "3",
-      "url": "https://github.com/lljwdbklb/lljwdbklb.github.io/releases/download/v1.0.4/qiang_release_104_3_chang2.apk",
-      "content": "1) 两个包桌面名称分开：抢场① / 抢场②，分屏抢两个号不会认错窗口；2) 版本 1.0.4 / build 3，便于确认装的是哪一版；3) 功能同 1.0.3：选块页内自旋、14:00 一帧落位、接受须知轮询、双包 OTA、grab.js 热更新。"
+      "version": "1.0.7",
+      "build": "6",
+      "url": "https://lljwdbklb.github.io/qiang/apk/qiang_release_107_6_chang2.apk",
+      "content": "1) 修复订场须知弹窗：条款强制滚到底，按标题倒计时等接受按钮解锁后再点接受，不再误关弹窗误报完成；2) 修复新版 canvas 绘制场地格子（带 rowspan/空行）的选中定位，按列几何排序取格；3) 免费场不再按 0 元判断，下一步高亮即可点。"
     }
   }
 }
