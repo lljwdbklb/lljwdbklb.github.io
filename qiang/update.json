@@ -1,21 +1,21 @@
 {
-  "version": "1.0.7",
-  "build": "6",
-  "url": "https://lljwdbklb.github.io/qiang/apk/qiang_release_107_6_chang.apk",
-  "content": "1) 修复订场须知弹窗：条款强制滚到底，按标题倒计时等接受按钮解锁后再点接受，不再误关弹窗误报完成；2) 修复新版 canvas 绘制场地格子（带 rowspan/空行）的选中定位，按列几何排序取格；3) 免费场不再按 0 元判断，下一步高亮即可点。",
+  "version": "1.0.8",
+  "build": "7",
+  "url": "https://lljwdbklb.github.io/qiang/apk/qiang_release_108_7_chang.apk",
+  "content": "1) 修复服务确认页「下一步」不自动跳转：绕过事件可信校验直调提交，双路定位组件，失败退回兜底点击；2) 确认页判定收紧到确认路由，避免课表残留误判；3) 提速最后一步提交，移除冗余探针；4) 清理弹窗绕过试验页入口。",
   "channel": "release",
   "packages": {
     "com.example.flutter_qiangchang": {
-      "version": "1.0.7",
-      "build": "6",
-      "url": "https://lljwdbklb.github.io/qiang/apk/qiang_release_107_6_chang.apk",
-      "content": "1) 修复订场须知弹窗：条款强制滚到底，按标题倒计时等接受按钮解锁后再点接受，不再误关弹窗误报完成；2) 修复新版 canvas 绘制场地格子（带 rowspan/空行）的选中定位，按列几何排序取格；3) 免费场不再按 0 元判断，下一步高亮即可点。"
+      "version": "1.0.8",
+      "build": "7",
+      "url": "https://lljwdbklb.github.io/qiang/apk/qiang_release_108_7_chang.apk",
+      "content": "1) 修复服务确认页「下一步」不自动跳转：绕过事件可信校验直调提交，双路定位组件，失败退回兜底点击；2) 确认页判定收紧到确认路由，避免课表残留误判；3) 提速最后一步提交，移除冗余探针；4) 清理弹窗绕过试验页入口。"
     },
     "com.example.flutter_qiangchang2": {
-      "version": "1.0.7",
-      "build": "6",
-      "url": "https://lljwdbklb.github.io/qiang/apk/qiang_release_107_6_chang2.apk",
-      "content": "1) 修复订场须知弹窗：条款强制滚到底，按标题倒计时等接受按钮解锁后再点接受，不再误关弹窗误报完成；2) 修复新版 canvas 绘制场地格子（带 rowspan/空行）的选中定位，按列几何排序取格；3) 免费场不再按 0 元判断，下一步高亮即可点。"
+      "version": "1.0.8",
+      "build": "7",
+      "url": "https://lljwdbklb.github.io/qiang/apk/qiang_release_108_7_chang2.apk",
+      "content": "1) 修复服务确认页「下一步」不自动跳转：绕过事件可信校验直调提交，双路定位组件，失败退回兜底点击；2) 确认页判定收紧到确认路由，避免课表残留误判；3) 提速最后一步提交，移除冗余探针；4) 清理弹窗绕过试验页入口。"
     }
   }
 }
